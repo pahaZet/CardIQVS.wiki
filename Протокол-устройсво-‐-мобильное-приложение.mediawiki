@@ -1,0 +1,11 @@
+# 1. ping
+Это команда запроса состояния устройства.
+Структура ответа на PING:
+struct mainPackStructure { 
+    uint8_t batteryPercent; //процент батарейки
+    uint8_t ecgPartsCount; // 0 - нет измерений, если >0, то число фреймов для получения
+    uint8_t loP; // состояние пина LO+ платы ECG
+    uint8_t loN; // состояние пина LO- платы ECG
+};
+
+
